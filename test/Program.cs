@@ -2,6 +2,7 @@ namespace test
 {
     internal static class Program
     {
+        // test comentario
         /// <summary>
         ///  The main entry point for the application.
         /// </summary>
